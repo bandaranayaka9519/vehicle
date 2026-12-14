@@ -12,22 +12,15 @@ carsEyebrow:"次の一台を見つけよう",carsTitle:"おすすめ車両",askI
 partsEyebrow:"必要なパーツを、必要なときに",partsTitle:"部品・アクセサリー",partsCopy:"カテゴリーからお探しいただくか、部品番号と車両情報を添えてお問い合わせください。",searchParts:"部品を検索...",partsSearchHint:"商品に関するお問い合わせを歓迎します。",addCart:"カートに追加",sellTitle:"次のカーライフへ<br>乗り換えませんか？",sellCopy:"お車・バイクの売却や下取りをご検討中ですか？車両情報をお送りください。担当者が内容を確認します。",sellPoint1:"自動車・バイクの査定相談",sellPoint2:"写真と車両情報を送信",sellPoint3:"わかりやすく丁寧な対応",valuationEyebrow:"査定のお申し込み",valuationTitle:"車両情報を入力してください",name:"お名前",phone:"電話番号",email:"メールアドレス",brand:"メーカー",model:"車種",mileage:"走行距離 (km)",condition:"車両状態",selectCondition:"状態を選択",excellent:"非常に良い",good:"良い",fair:"普通",needsRepair:"修理が必要",photos:"車両写真",photoHint:"画像プレビューのみです。バックエンド接続前はファイル送信されません。",comments:"その他ご要望",sendInquiry:"査定依頼内容を作成",aboutEyebrow:"YCB MUSASHIについて",aboutTitle:"信頼を大切に。<br>品質を追求。",aboutCopy:"YCB Musashi International 株式会社は、自動車・バイクの売買、自動車部品販売、買取サービス、国際取引に取り組んでいます。明確なコミュニケーション、丁寧なサービス、お客様一人ひとりへの敬意を大切にします。",value1:"信頼性",value2:"透明性",value3:"グローバルな視点",contactEyebrow:"お問い合わせ",contactTitle:"お気軽に<br>ご相談ください。",contactCopy:"車両・部品・買取についてのご質問など、お気軽にメッセージをお送りください。",company:"会社名",businessHours:"営業時間",hoursPlaceholder:"営業時間はお問い合わせください",location:"所在地",locationPlaceholder:"日本・住所を追加してください",subject:"件名",message:"メッセージ",prepareMessage:"メッセージを作成",mapTitle:"地図の表示エリア",mapCopy:"正式な所在地とGoogleマップをここに追加してください。",footerTag:"高品質な車両、信頼のサービス、世界へのつながり。",yourCart:"カート",subtotal:"小計",cartDisclaimer:"デモ用カートです。決済・注文処理は行われません。",askAboutItems:"商品について問い合わせる",noResults:"該当する車両はありません。",noParts:"該当する商品はありません。",added:"カートに追加しました。",emptyCart:"カートは空です。",prepared:"お問い合わせ内容を作成しました。送信には安全なバックエンドまたはメールサービスの接続が必要です。",preparedValuation:"査定依頼内容を作成しました。写真を含む送信には安全なバックエンドの接続が必要です。"
 }};
 const vehicles=[
- {id:1,type:"car",name:"Toyota Prius S",year:2020,km:42000,engine:"1,800 cc",price:1850000,img:"https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=900&q=80"},
- {id:2,type:"car",name:"Nissan Skyline",year:2018,km:58000,engine:"2,000 cc",price:2680000,img:"https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=80"},
- {id:3,type:"car",name:"Honda Civic",year:2021,km:26000,engine:"1,500 cc",price:2950000,img:"https://images.unsplash.com/photo-1606152421802-db97b9c7a11b?auto=format&fit=crop&w=900&q=80"},
- {id:4,type:"bike",name:"Honda CB Series",year:2019,km:18000,engine:"400 cc",price:620000,img:"https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=900&q=80"},
- {id:5,type:"bike",name:"Yamaha Sport",year:2022,km:8500,engine:"250 cc",price:540000,img:"https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=900&q=80"},
- {id:6,type:"car",name:"Mercedes-Benz C-Class",year:2017,km:64000,engine:"2,000 cc",price:2250000,img:"https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=80"}
-];
-const categories=["Engine Parts","Body Parts","Tires & Wheels","Batteries","Brake Systems","Lighting","Motorcycle Parts","Accessories"];
+ {id:1,type:"car"
+ {id:2,type:"car" 
+ {id:5,type:"bike" const categories=["Engine Parts","Body Parts","Tires & Wheels","Batteries","Brake Systems","Lighting","Motorcycle Parts","Accessories"];
 const categoryJa=["エンジン部品","ボディ部品","タイヤ・ホイール","バッテリー","ブレーキシステム","ライト類","バイク部品","アクセサリー"];
 const products=[
- {id:101,name:"Engine Oil Filter",ja:"エンジンオイルフィルター",desc:"Replacement filter · confirm fitment",price:2200,cat:0,icon:"⚙"},
- {id:102,name:"Brake Pad Set",ja:"ブレーキパッドセット",desc:"Front brake set · vehicle dependent",price:6800,cat:4,icon:"◉"},
- {id:103,name:"Alloy Wheel",ja:"アルミホイール",desc:"Single wheel · size subject to stock",price:18000,cat:2,icon:"◉"},
- {id:104,name:"LED Headlight",ja:"LEDヘッドライト",desc:"Automotive lighting accessory",price:7500,cat:5,icon:"✦"}
-];
-let language="en",cart=[];
+ {id:101,name:
+ {id:102,name:"
+ {id:103,name:"
+ {id:104,name:"let language="en",cart=[];
 const money=n=>"¥"+n.toLocaleString("ja-JP");
 function t(key){return translations[language][key]||translations.en[key]||key}
 function applyLanguage(){document.documentElement.lang=language;document.querySelectorAll("[data-i18n]").forEach(el=>{const val=t(el.dataset.i18n);if(val.includes("<br>"))el.innerHTML=val;else el.textContent=val});document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>el.placeholder=t(el.dataset.i18nPlaceholder));document.querySelectorAll(".lang-btn").forEach(b=>b.classList.toggle("active",b.dataset.lang===language));renderVehicles();renderParts();renderCart()}
