@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="YCB Musashi International — used cars, motorcycles, automotive parts, purchasing and international vehicle trading in Japan.">
+  <meta name="theme-color" content="#101114">
+  <title>YCB Musashi International 株式会社 | Automotive Trading</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><span data-i18n="topline">JAPANESE QUALITY. GLOBAL CONNECTIONS.</span><span>YCB MUSASHI INTERNATIONAL</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="YCB Musashi International home">
+      <span class="brand-mark">YCB<span>◆</span></span>
+      <span class="brand-name">MUSASHI INTERNATIONAL<small>株式会社</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#cars" data-i18n="navCars">Used Cars</a>
+      <a href="#bikes" data-i18n="navBikes">Motorcycles</a>
+      <a href="#parts" data-i18n="navParts">Auto Parts</a>
+      <a href="#sell" data-i18n="navSell">Sell Your Vehicle</a>
+      <a href="#about" data-i18n="navAbout">About Us</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <span class="lang-divider">/</span>
+      <button class="lang-btn" data-lang="ja">日本語</button>
+      <button class="cart-trigger" id="cartToggle" aria-label="Shopping cart">CART <b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content wrap">
+        <p class="eyebrow" data-i18n="heroEyebrow">YCB MUSASHI INTERNATIONAL 株式会社</p>
+        <h1 data-i18n="heroTitle">YOUR TRUSTED PARTNER<br>IN AUTOMOTIVE TRADING.</h1>
+        <p class="hero-jp">信頼と品質をつなぐ、自動車のパートナー</p>
+        <p class="hero-copy" data-i18n="heroCopy">Discover quality vehicles, dependable parts and thoughtful service — connecting Japan with the world.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-red" href="#cars" data-i18n="browseCars">Browse Vehicles</a>
+          <a class="btn btn-outline" href="#contact" data-i18n="contactUs">Contact Us</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>01</strong><span data-i18n="statOne">VEHICLE SALES</span></div>
+          <div><strong>02</strong><span data-i18n="statTwo">PARTS & ACCESSORIES</span></div>
+          <div><strong>03</strong><span data-i18n="statThree">GLOBAL TRADING</span></div>
+        </div>
+      </div>
+      <div class="hero-vertical">DRIVE YOUR NEXT CHAPTER</div>
+    </section>
+
+    <section class="intro-section wrap section-pad">
+      <div><p class="eyebrow red" data-i18n="introEyebrow">WHAT WE DO</p><h2 data-i18n="introTitle">MOVING YOU<br>FORWARD.</h2></div>
+      <p class="intro-text" data-i18n="introText">From carefully selected used cars and motorcycles to quality automotive parts, YCB Musashi International supports every step of your journey. We aim to make vehicle trading clear, convenient and reliable.</p>
+    </section>
+
+    <section class="inventory section-pad" id="cars">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow red" data-i18n="carsEyebrow">FIND YOUR NEXT DRIVE</p><h2 data-i18n="carsTitle">FEATURED VEHICLES</h2></div><a href="#contact" class="text-link" data-i18n="askInventory">ASK ABOUT INVENTORY ↗</a></div>
+        <div class="filters">
+          <input id="vehicleSearch" type="search" placeholder="Search make or model" data-i18n-placeholder="searchVehicle">
+          <select id="vehicleType" aria-label="Vehicle type"><option value="all" data-i18n="allTypes">All types</option><option value="car" data-i18n="carsOnly">Cars</option><option value="bike" data-i18n="bikesOnly">Motorcycles</option></select>
+          <select id="priceFilter" aria-label="Maximum price"><option value="all" data-i18n="anyPrice">Any price</option><option value="1000000">Under ¥1,000,000</option><option value="3000000">Under ¥3,000,000</option><option value="5000000">Under ¥5,000,000</option></select>
+          <select id="yearFilter" aria-label="Minimum year"><option value="all" data-i18n="anyYear">Any year</option><option value="2020">2020+</option><option value="2015">2015+</option><option value="2010">2010+</option></select>
+        </div>
+        <div class="vehicle-grid" id="vehicleGrid"></div>
+        <p class="demo-note" data-i18n="demoNote">Sample listings for layout demonstration only. Replace with verified stock, prices and specifications before publishing.</p>
+      </div>
+    </section>
+
+    <section class="bike-feature section-pad" id="bikes">
+      <div class="wrap bike-layout">
+        <div class="bike-image" role="img" aria-label="Motorcycle on a mountain road"></div>
+        <div class="bike-copy"><p class="eyebrow red" data-i18n="bikeEyebrow">TWO WHEELS. ENDLESS POSSIBILITIES.</p><h2 data-i18n="bikeTitle">THE ROAD<br>IS YOURS.</h2><p data-i18n="bikeCopy">Explore our motorcycle selection, from practical city rides to machines built for the open road. Ask us about current availability and trade-in options.</p><a class="btn btn-red" href="#cars" data-i18n="browseBikes">Browse Motorcycles</a></div>
+      </div>
+    </section>
+
+    <section class="parts-section section-pad" id="parts">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow red" data-i18n="partsEyebrow">THE RIGHT PART FOR THE JOB</p><h2 data-i18n="partsTitle">PARTS & ACCESSORIES</h2></div><p class="section-side" data-i18n="partsCopy">Browse selected categories or contact us with the part number and vehicle details.</p></div>
+        <div class="parts-grid" id="partsGrid"></div>
+        <div class="parts-search"><input id="partSearch" type="search" placeholder="Search parts..." data-i18n-placeholder="searchParts"><span data-i18n="partsSearchHint">Product enquiries are welcome.</span></div>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="sell-section section-pad" id="sell">
+      <div class="wrap sell-layout">
+        <div><p class="eyebrow">SELL WITH CONFIDENCE</p><h2 data-i18n="sellTitle">READY FOR<br>YOUR NEXT RIDE?</h2><p data-i18n="sellCopy">Thinking of selling or trading in your car or motorcycle? Send us the details and our team can review your inquiry.</p><ul class="check-list"><li data-i18n="sellPoint1">Cars and motorcycles considered</li><li data-i18n="sellPoint2">Share photos and vehicle details</li><li data-i18n="sellPoint3">Clear, friendly communication</li></ul></div>
+        <form class="form-card" id="valuationForm">
+          <p class="eyebrow red" data-i18n="valuationEyebrow">REQUEST A VALUATION</p><h3 data-i18n="valuationTitle">Tell us about your vehicle</h3>
+          <div class="form-grid">
+            <label><span data-i18n="name">Name</span><input name="name" required autocomplete="name"></label>
+            <label><span data-i18n="phone">Phone</span><input name="phone" type="tel" required autocomplete="tel"></label>
+            <label class="full"><span data-i18n="email">Email</span><input name="email" type="email" required autocomplete="email"></label>
+            <label><span data-i18n="brand">Brand</span><input name="brand" required></label>
+            <label><span data-i18n="model">Model</span><input name="model" required></label>
+            <label><span data-i18n="year">Year</span><input name="year" type="number" min="1950" max="2027"></label>
+            <label><span data-i18n="mileage">Mileage (km)</span><input name="mileage" type="number" min="0"></label>
+            <label class="full"><span data-i18n="condition">Vehicle condition</span><select name="condition"><option value="" data-i18n="selectCondition">Select condition</option><option data-i18n="excellent">Excellent</option><option data-i18n="good">Good</option><option data-i18n="fair">Fair</option><option data-i18n="needsRepair">Needs repair</option></select></label>
+            <label class="full"><span data-i18n="photos">Vehicle photos</span><input id="vehiclePhotos" name="photos" type="file" accept="image/*" multiple><small data-i18n="photoHint">Image preview only. Files are not uploaded until a backend is connected.</small><div id="photoPreview" class="photo-preview"></div></label>
+            <label class="full"><span data-i18n="comments">Additional comments</span><textarea name="comments" rows="3"></textarea></label>
+          </div>
+          <button class="btn btn-red btn-full" type="submit" data-i18n="sendInquiry">Prepare Inquiry</button>
+          <p class="form-status" id="valuationStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="wrap about-layout">
+        <div><p class="eyebrow red" data-i18n="aboutEyebrow">ABOUT YCB MUSASHI</p><h2 data-i18n="aboutTitle">BUILT ON TRUST.<br>DRIVEN BY QUALITY.</h2></div>
+        <div><p data-i18n="aboutCopy">YCB Musashi International 株式会社 is focused on vehicle and motorcycle trading, automotive parts sales, purchasing services and international connections. Our approach is grounded in clear communication, careful service and respect for every customer.</p><div class="values"><div><b>01</b><span data-i18n="value1">Reliability</span></div><div><b>02</b><span data-i18n="value2">Transparency</span></div><div><b>03</b><span data-i18n="value3">Global outlook</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="wrap contact-layout">
+        <div><p class="eyebrow red" data-i18n="contactEyebrow">LET'S TALK</p><h2 data-i18n="contactTitle">HOW CAN WE<br>HELP YOU?</h2><p data-i18n="contactCopy">Have a question about a vehicle, a part or selling your vehicle? Send us a message.</p><div class="contact-details"><p><small data-i18n="company">COMPANY</small><strong>YCB Musashi International 株式会社</strong></p><p><small data-i18n="businessHours">BUSINESS HOURS</small><strong data-i18n="hoursPlaceholder">Please contact us for current hours</strong></p><p><small data-i18n="location">LOCATION</small><strong data-i18n="locationPlaceholder">Japan · Address to be added</strong></p></div></div>
+        <form class="contact-form" id="contactForm">
+          <label><span data-i18n="name">Name</span><input name="name" required></label>
+          <label><span data-i18n="email">Email</span><input name="email" type="email" required></label>
+          <label><span data-i18n="phone">Phone (optional)</span><input name="phone" type="tel"></label>
+          <label><span data-i18n="subject">Subject</span><input name="subject" required></label>
+          <label><span data-i18n="message">Message</span><textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn-red" type="submit" data-i18n="prepareMessage">Prepare Message</button><p class="form-status" id="contactStatus" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="map-placeholder wrap"><span>⌖</span><div><strong data-i18n="mapTitle">MAP LOCATION PLACEHOLDER</strong><p data-i18n="mapCopy">Add your verified business address and Google Maps embed here.</p></div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-main"><a class="brand footer-brand" href="#home"><span class="brand-mark">YCB<span>◆</span></span><span class="brand-name">MUSASHI INTERNATIONAL<small>株式会社</small></span></a><p data-i18n="footerTag">Quality Vehicles. Trusted Service. International Connections.</p><p class="footer-jp">高品質な車両、信頼のサービス、世界へのつながり。</p><div class="footer-links"><a href="#cars" data-i18n="navCars">Used Cars</a><a href="#bikes" data-i18n="navBikes">Motorcycles</a><a href="#parts" data-i18n="navParts">Auto Parts</a><a href="#about" data-i18n="navAbout">About Us</a><a href="#contact" data-i18n="navContact">Contact</a></div></div>
+    <div class="wrap footer-bottom"><span>© <span id="yearNow"></span> YCB Musashi International 株式会社</span><span>JAPAN · INTERNATIONAL AUTOMOTIVE TRADING</span></div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="cart-head"><h3 data-i18n="yourCart">Your Cart</h3><button id="cartClose" aria-label="Close cart">✕</button></div><div id="cartItems"></div><div class="cart-total"><span data-i18n="subtotal">Subtotal</span><strong id="cartTotal">¥0</strong></div><p class="cart-disclaimer" data-i18n="cartDisclaimer">Demo cart only. No payment or order is processed.</p><a class="btn btn-red btn-full" href="#contact" id="cartInquiry" data-i18n="askAboutItems">Ask about items</a></aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <script src="script.js"></script>
+</body>
+</html>
